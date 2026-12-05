@@ -74,7 +74,7 @@ For more context on the program itself, see my deep-dive: [Kubernetes AI Conform
 ```
 dra-prioritized-list-tutorial/
 ├── README.md                              # This file
-├── LICENSE                                # See parent repository root for license terms (CC BY-SA 4.0)
+├── LICENSE                                # See the repository root for license terms (Apache-2.0 for code, CC BY-SA 4.0 for content)
 ├── 01-cluster-setup/
 │   └── kind-dra-config.yaml               # Multi-node Kind cluster with DRA enabled
 ├── 02-driver-install/
@@ -361,11 +361,9 @@ Quiet work. Foundational.
 
 ---
 
-## License
+## Licenses
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](../LICENSE). Documentation is licensed under [CC BY-SA 4.0](../LICENSE-content).
 
-This tutorial is published under the Creative Commons Attribution-ShareAlike 4.0 International License.
-See the repository root [LICENSE](../LICENSE) file for full terms.
-
----
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0) [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)---
 
 *Maintained by Christian Dussol
